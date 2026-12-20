@@ -1,8 +1,4 @@
-data/*.csv
-analysis_outputs/
-analysis_outputs_r2/
-/results_manifest.json
-/results_manifest_r2.json
-.venv/
-__pycache__/
+voice_features.csv
 .ipynb_checkpoints/
+__pycache__/
+.venv/
